@@ -3166,5 +3166,13 @@
     "tt_buy": "93.38",
     "bills_sell": "93.99",
     "bills_buy": "94.04"
+  },
+  {
+    "timestamp": "2026-12-31 04:41:47",
+    "currency": "USD",
+    "tt_sell": "93.38",
+    "tt_buy": "93.33",
+    "bills_sell": "93.94",
+    "bills_buy": "93.99"
   }
 ]
